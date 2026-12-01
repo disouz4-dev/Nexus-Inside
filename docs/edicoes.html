@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus Baby — Edições</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --line:#272c36; --fg:#e8eaf0; --dim:#9aa3b2;
+    --accent:#5b8cff; --free:#7a8599; --ess:#4fb286; --pro:#c9a24a;
+    --yes:#4fb286; --no:#3a404c;
+  }
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --bg:#f6f7f9; --card:#ffffff; --line:#e4e7ee; --fg:#1b1f27; --dim:#5a6577;
+      --accent:#2f5fe0; --free:#6b7688; --ess:#2f9b6f; --pro:#b08a2e; --no:#d7dbe3;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0f1115; --card:#171a21; --line:#272c36; --fg:#e8eaf0; --dim:#9aa3b2;
+    --accent:#5b8cff; --free:#7a8599; --ess:#4fb286; --pro:#c9a24a; --no:#3a404c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:960px;margin:0 auto;padding:48px 16px 72px}
+  header{text-align:center;margin-bottom:40px}
+  h1{font-size:2rem;margin:0 0 8px;letter-spacing:-.02em}
+  .sub{color:var(--dim);font-size:1.05rem;margin:0 auto;max-width:34rem}
+  .tag{display:inline-block;margin-top:14px;font-size:.8rem;color:var(--dim);
+    border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+  .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px}
+  .grid>div{background:var(--card);padding:13px 14px}
+  .head{position:sticky;top:0}
+  .head .edi{font-weight:700;text-align:center;font-size:1.05rem}
+  .edi .price{display:block;font-weight:500;font-size:.82rem;color:var(--dim);margin-top:2px}
+  .free{color:var(--free)} .ess{color:var(--ess)} .pro{color:var(--pro)}
+  .rowlabel{color:var(--fg);font-weight:500}
+  .sec{grid-column:1/-1;background:transparent;padding:22px 2px 6px;color:var(--dim);
+    font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+  .cell{text-align:center;font-variant-numeric:tabular-nums}
+  .n{font-weight:600;font-size:1.05rem}
+  .yes{color:var(--yes);font-weight:700} .no{color:var(--no)}
+  .sm{font-size:.82rem;color:var(--dim)}
+  footer{margin-top:34px;color:var(--dim);font-size:.85rem;text-align:center;line-height:1.7}
+  @media (max-width:640px){
+    h1{font-size:1.55rem}
+    .grid{grid-template-columns:1.25fr .9fr .9fr .9fr;font-size:.9rem}
+    .grid>div{padding:10px 8px}
+    .head .edi{font-size:.92rem}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Nexus Baby</h1>
+    <p class="sub">Um motor de modelagem, três edições. Comece de graça e cresça quando quiser —
+      a mesma pedaleira, cada edição liberando mais.</p>
+    <span class="tag">Free · Essentials · Pro</span>
+  </header>
+
+  <div class="grid">
+    <!-- header row -->
+    <div class="head rowlabel"></div>
+    <div class="head edi free">Free<span class="price">Grátis</span></div>
+    <div class="head edi ess">Essentials<span class="price">preço a definir</span></div>
+    <div class="head edi pro">Pro<span class="price">preço a definir</span></div>
+
+    <div class="sec">Equipamento</div>
+    <div class="rowlabel">Amplificadores modelados</div>
+    <div class="cell n">9</div><div class="cell n">15</div><div class="cell n">22</div>
+
+    <div class="rowlabel">Caixas (resposta de impulso)</div>
+    <div class="cell n">9</div><div class="cell n">11</div><div class="cell n">13</div>
+
+    <div class="rowlabel">Pedais de drive</div>
+    <div class="cell n">4</div><div class="cell n">8</div><div class="cell n">10</div>
+
+    <div class="rowlabel">Carregar IR própria</div>
+    <div class="cell no">—</div><div class="cell no">—</div><div class="cell yes">✓</div>
+
+    <div class="sec">Efeitos</div>
+    <div class="rowlabel">Modulações</div>
+    <div class="cell n">6</div><div class="cell n">9</div><div class="cell n">12</div>
+
+    <div class="rowlabel">Delays</div>
+    <div class="cell n">4</div><div class="cell n">6</div><div class="cell n">8</div>
+
+    <div class="rowlabel">Reverbs</div>
+    <div class="cell n">4</div><div class="cell n">6</div><div class="cell n">8</div>
+
+    <div class="rowlabel">Noise gate</div>
+    <div class="cell no">—</div><div class="cell yes">✓</div><div class="cell yes">✓</div>
+
+    <div class="rowlabel">Compressor</div>
+    <div class="cell no">—</div><div class="cell yes">✓</div><div class="cell yes">✓</div>
+
+    <div class="rowlabel">Equalizador</div>
+    <div class="cell no">—</div><div class="cell sm">low/high</div><div class="cell sm">low/high + 5 bandas</div>
+
+    <div class="rowlabel">Whammy</div>
+    <div class="cell no">—</div><div class="cell no">—</div><div class="cell yes">✓</div>
+
+    <div class="rowlabel">Afinação (Drop)</div>
+    <div class="cell no">—</div><div class="cell no">—</div><div class="cell yes">✓</div>
+
+    <div class="sec">Uso</div>
+    <div class="rowlabel">Estéreo (fone / USB)</div>
+    <div class="cell sm">parcial</div><div class="cell sm">ampliado</div><div class="cell sm">completo</div>
+
+    <div class="rowlabel">Controlador externo (pedal USB)</div>
+    <div class="cell no">—</div><div class="cell yes">✓</div><div class="cell yes">✓</div>
+
+    <div class="rowlabel">Presets</div>
+    <div class="cell n">6</div><div class="cell n">6</div><div class="cell n">6</div>
+
+    <div class="rowlabel">Gravação pela DAW (USB)</div>
+    <div class="cell yes">✓</div><div class="cell yes">✓</div><div class="cell yes">✓</div>
+  </div>
+
+  <footer>
+    Todas as edições rodam no mesmo aparelho e se atualizam pela mesma pedaleira.<br>
+    A Free é completa para tocar; Essentials e Pro abrem mais equipamento e recursos.
+  </footer>
+</div>
+</body>
+</html>
